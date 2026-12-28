@@ -2,8 +2,6 @@
 
 MATLAB code for the study "Influence of ETCCDI extreme climate indices on the discharge of the Ouémé River at Bonou (Benin, 1991–2020)".
 
-> **Draft. Keep this repository private until the "To complete" list below is empty.**
-
 ## Scripts, in order of use
 
 | Script (`code/`) | Purpose |

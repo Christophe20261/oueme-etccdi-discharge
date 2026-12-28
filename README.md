@@ -24,7 +24,7 @@ Run `addpath(genpath('code'))` before using the scripts.
 
 ## Data
 
-The input data are not included. Daily rainfall and temperature come from Météo-Bénin and daily discharge at Bonou from the Direction Générale de l'Eau (DGEau). Access must be requested from these institutions.
+The input data are not included. Daily rainfall and temperature come from Météo-Bénin and daily discharge at Bonou from the Direction Générale de l'Eau (DGEau).
 
 ## Processing notes
 

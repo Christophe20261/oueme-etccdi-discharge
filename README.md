@@ -31,13 +31,6 @@ The input data are not included. Daily rainfall and temperature come from Mété
 - Missing daily rainfall values are set to 0 before the indices are computed.
 - Percentile thresholds use an 11-day window centred on each calendar day.
 
-## To complete before publication
-
-- [ ] Origin of the 2015–2020 daily maximum and minimum temperatures at Parakou and Savè: state whether they are observed or reconstructed, describe the method, and add the script that was used.
-- [ ] Code for the basin interpolation (IDW) and the maps
-- [ ] Code for the Shapiro–Wilk test
-- [ ] Authors, licence and citation of the article
-
 ## Third-party code
 
 The files in `code/third_party/` are not ours. Wavelet software was provided by C. Torrence and G. Compo, and is available at http://paos.colorado.edu/research/wavelets/. Their copyright notices are kept in the files.
